@@ -5,3 +5,5 @@ tool("duckdb")
 catalog("bidamas/CATALOG.md")
 coverage("gen/test-beside.b")
 
+generate("okite-rules", "bidamas/okite/RULES.md", "gen/okite-rules.b")
+check("okite-laws", "gen/okite-laws.b", {stage: :push})
