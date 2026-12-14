@@ -695,7 +695,7 @@ def refuse_outcome(rs)
   if is_empty(rs)
     [:value, nil, nil]
   else
-    [:refused, kyohi::kind(first(rs)), join(map(kyohi::why, rs), "; ")]
+    [:refused, first(first(rs)), join(map(second, rs), "; ")]
   end
 end
 
